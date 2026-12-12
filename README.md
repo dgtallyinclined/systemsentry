@@ -1,4 +1,6 @@
-# System Sentry 2.1
+# Manager 2.3
+
+<sub>Formerly Manager. Same app, same licence, new name.</sub>
 
 **One tiny Windows app that looks after your PC, your devices and your connections.**
 Your mouse, keyboard, screens, sound, Wi-Fi, Bluetooth, apps and storage, in one small window next to the clock.
@@ -9,13 +11,13 @@ Your mouse, keyboard, screens, sound, Wi-Fi, Bluetooth, apps and storage, in one
 
 [**Download the latest release**](../../releases/latest)  |  [**Buy a licence ($9)**](https://buy.polar.sh/polar_cl_ZwDDTx3mIVMecB9yPPVLnD0n4tjBzUP6Q31F00CNd72)
 
-<p align="center"><img src="docs/batteries.png" alt="System Sentry: battery levels for every device" width="320"></p>
+<p align="center"><img src="docs/batteries.png" alt="Manager: battery levels for every device" width="320"></p>
 
 ---
 
 ## Why it exists
 
-Sentry means a guard at the door: someone who watches what comes in and what goes out. System Sentry started as a small watcher for memory and battery, and 2.x brings the whole desk under one roof: the **inputs** (mouse, keyboard, screens, sound), the **connections** (Wi-Fi, Bluetooth) and the **health** of the PC itself.
+Manager started life as Manager, a small watcher for memory and battery. It now brings the whole desk under one roof: the **inputs** (mouse, keyboard, screens, sound), the **connections** (Wi-Fi, Bluetooth) and the **health** of the PC itself.
 
 It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer, a separate display tool, a separate clean-up tool) with one app you can read in a glance.
 
@@ -64,7 +66,7 @@ It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer
 - **One mouse and keyboard for two Windows PCs** on the same Wi-Fi. Move the pointer off the screen edge and it carries on onto the other PC; typing follows your last click.
 - **Ctrl+Alt+1 / Ctrl+Alt+2** jump straight to either PC. Copied text can be pasted on the other one.
 - **Pair mode** keeps both PCs on the same Wi-Fi network.
-- The link is encrypted and paired once with a short code. Install System Sentry on both PCs; your licence covers both.
+- The link is encrypted and paired once with a short code. Install Manager on both PCs; your licence covers both.
 - Forwarded input does not reach the Windows lock screen or windows running as administrator.
 
 ### Mouse to another channel (new in 2.1)
@@ -94,12 +96,12 @@ It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer
 <img src="docs/licence.png" alt="Licence" width="230">
 </p>
 
-<sub>Screenshots show the classic 1.x screens with sample data. The 2.1 window adds the Mouse, Keyboard, Display, Sound and Connections tabs.</sub>
+<sub>Screenshots show the classic 1.x screens with sample data. The 2.3 window adds the Mouse, Keyboard, Display, Sound and Connections tabs.</sub>
 
 ## Install
 
-1. Download `SystemSentry-2.1.zip` from the [Releases](../../releases/latest) page and unzip it anywhere.
-2. Run `SystemSentry.exe`. Look for the icon near the clock (it may sit under the ^ arrow).
+1. Download `Manager.exe` from the [Releases](../../releases/latest) page and save it anywhere.
+2. Run `Manager.exe`. Look for the icon near the clock (it may sit under the ^ arrow).
 3. Optional: open the gear and switch on **Start with Windows**.
 
 Requires Windows 11 (64-bit). Windows 10 has not been tested yet. It uses the .NET Framework that comes with Windows, so there is nothing else to install.
@@ -114,11 +116,11 @@ Windows may show a SmartScreen notice the first time because the app is new. Cho
 
 ## Privacy
 
-System Sentry has no account and no analytics. It reads your PC's own numbers to show them to you. It talks to the internet only to check your licence key with the payment provider. If you use Two laptops, your two PCs also talk to each other directly over your own network, encrypted; nothing goes anywhere else.
+Manager has no account and no analytics. It reads your PC's own numbers to show them to you. It talks to the internet only to check your licence key with the payment provider. If you use Two laptops, your two PCs also talk to each other directly over your own network, encrypted; nothing goes anywhere else.
 
 ## Not affiliated
 
-Logitech and MX Master are trademarks of Logitech. System Sentry is an independent app and is not made, endorsed or supported by Logitech or Microsoft.
+Logitech and MX Master are trademarks of Logitech. Manager is an independent app and is not made, endorsed or supported by Logitech or Microsoft.
 
 ## Support
 
